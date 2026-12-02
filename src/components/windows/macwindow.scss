@@ -52,3 +52,11 @@
 .main-content{
     height:100%;
 }
+
+.window-titlebar {
+  cursor: move;   
+}
+
+.window-titlebar .dot {
+  cursor: pointer;
+}

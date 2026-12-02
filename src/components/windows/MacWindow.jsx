@@ -35,7 +35,6 @@ const MacWindow = ({children, height = "50vh", width = "30vw" ,windowName}) => {
                 setWindowFullScreen({...windowFullScreen,[windowName]:{x:0, y:0, height:"100vh", width:"100vw", isFullScreen: false}});
             }
             else{
-            console.log("LULU")
             setWindowFullScreen({...windowFullScreen,[windowName]:{x:box.x, y:box.y, height:box.height, width:box.width, isFullScreen: true}});
             setBox({x:0, y:0, width:"100vw", height:"100vh"})
             console.log(windowFullScreen);
@@ -45,7 +44,9 @@ const MacWindow = ({children, height = "50vh", width = "30vw" ,windowName}) => {
 
 
   return (
-    <Rnd size={{
+    <Rnd
+        dragHandleClassName="window-titlebar"   // CHANGE 1: only the title bar can drag the window
+        size={{
         width:box.width,
         height:box.height}}
         position={{
@@ -74,7 +75,7 @@ const MacWindow = ({children, height = "50vh", width = "30vw" ,windowName}) => {
     >
         <div 
             className="window no-bar">
-            <div className="nav">
+            <div className="nav window-titlebar">   {/* CHANGE 2: added the window-titlebar class */}
                 <div className="dots">
                     <div 
                         onClick={() => {setWindowState(state=>({...state,[windowName]:false}))}}

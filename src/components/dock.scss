@@ -24,6 +24,7 @@
     width:3.75rem;
     transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
     position:relative;
+    // margin-top: 2rem;
 }
 
 .icon-line {
@@ -73,3 +74,22 @@
     transform: scale(1.02) translateY(-3%);
 }
 
+.title{
+    // position: absolute;
+    z-index:1000;
+    color:white;
+    // bottom: -0.5rem;
+    font-size: 0.75rem;
+}
+
+.github-title{
+    left:1.5rem;
+}
+
+.container{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:0.3rem;
+}

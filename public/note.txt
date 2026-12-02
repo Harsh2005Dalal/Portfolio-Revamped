@@ -1,7 +1,8 @@
 /**
  * @file: profile.config.ts
- * @author: Engineering Portfolio
- * @summary: A high-performance full-stack engineer.
+ * @author: Harsh Dalal
+ * @summary: Backend-leaning full-stack engineer. B.Tech CSE @ IIT Ropar.
+ * @contact: harsh2005dalalwork@gmail.com | +91-9896275498
  */
 
 // --------------------------------------------------
@@ -9,19 +10,33 @@
 // --------------------------------------------------
 
 const TECH_STACK = {
-  frontend: [
-    "React.js",    // 100%
-    "Next.js",     // 95%
-    "TailwindCSS", // 90%
-    "Three.js",    // 70%
-  ],
+  languages: ["C", "C++", "Python", "JavaScript"],
   backend: [
-    "Node.js",     // 90%
-    "PostgreSQL",  // 85%
-    "Redis",       // 75%
-    "Docker",      // 80%
+    "Node.js",
+    "Express",
+    "Flask",
+    "FastAPI",
+    "REST APIs",
+    "Authentication",
+    "RBAC",
+    "Microservices",
   ],
-  tools: ["AWS", "Git", "Figma", "Linux"]
+  frontend: ["React", "Next.js", "Tailwind CSS"],
+  databases: [
+    "MongoDB",
+    "PostgreSQL",
+    "CouchDB",
+    "Indexing",
+    "Query Optimization",
+  ],
+  devops: ["Docker", "AWS", "Git", "Linux", "CI/CD"],
+  concepts: [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "System Design Basics",
+    "Distributed Systems",
+  ],
 };
 
 // --------------------------------------------------
@@ -29,66 +44,183 @@ const TECH_STACK = {
 // --------------------------------------------------
 
 class ProfessionalHistory {
-  
-  /** * CURRENT ROLE
-   * @period 2023 - Present 
-   */
-  public async TechFlow_Systems(): Promise<Impact> {
-    const role = "Senior Full-Stack Engineer";
-    
-    // Key Achievements
-    const optimized = await api.optimize({ strategy: "Redis Caching" });
-    const latencyReduction = "40%";
-    
-    const leadership = this.mentor(["Jr. Dev 1", "Jr. Dev 2", "Jr. Dev 3"]);
-    const architecture = "Monolith -> Microservices Migration";
-    
-    return { role, optimized, architecture, leadership };
-  }
 
-  /** * PREVIOUS ROLE
-   * @period 2021 - 2023
+  /**
+   * CURRENT ROLE
+   * @period Jan 2025 - Present
+   * @stack React, Flask, FastAPI, PostgreSQL, Docker
    */
-  public PixelPerfect_Studios(): void {
-    this.role = "Frontend Developer";
-    this.focus = "High-Fidelity Animations";
-    
-    // Implemented GSAP scroll-triggers for 15+ clients
-    // Improved Lighthouse Performance Scores: 65 -> 98
+  public async Aircontact_Systems(): Promise<Impact> {
+    const role = "Software Engineering Intern";
+
+    // Cloud-Native Algorithmic Trading Platform
+    const platform = "Cloud-Native Algorithmic Trading Platform";
+    const backend = await this.architect({
+      services: "Scalable backend services",
+      using: ["FastAPI", "Flask"],
+    });
+
+    const apis = this.design({
+      type: "RESTful APIs",
+      covers: ["strategy execution", "order management", "portfolio tracking"],
+      security: ["secure authentication", "RBAC"],
+    });
+
+    const distributed = this.design({
+      modules: "Backend modules following distributed systems principles",
+      goal: "scalable trade execution + concurrent user requests",
+    });
+
+    const async = await this.implement({
+      what: "Asynchronous task processing + scalable infrastructure",
+      goal: "near real-time trade execution and market data ingestion",
+    });
+
+    const pipelines = this.build({
+      what: "Efficient data processing pipelines",
+      for: "streaming market data and analytics workloads",
+    });
+
+    // Multi-Tenant Hospital Management System
+    const hms = this.develop({
+      system: "Multi-Tenant Hospital Management System",
+      features: ["tenant-level data isolation", "subscription-based access control"],
+      integrations: ["Razorpay", "Odoo"], // into a custom backend
+    });
+
+    return { role, platform, backend, apis, distributed, async, pipelines, hms };
   }
 }
 
 // --------------------------------------------------
-// 3. COMPETITIVE ACHIEVEMENTS
+// 3. PROJECTS
 // --------------------------------------------------
 
-interface HackathonWin {
-  rank: number;
-  event: string;
-  project: string;
+interface Project {
+  name: string;
+  stack: string[];
+  highlights: string[];
 }
 
-const trophyCabinet: HackathonWin[] = [
+const projects: Project[] = [
   {
-    rank: 1,
-    event: "Global AI Hackathon 2024",
-    project: "EcoVision (Computer Vision Waste Segregation)",
-    // Prize: $5,000
+    name: "Multi-Tenant Hospital Management System",
+    stack: ["FastAPI", "Flask", "PostgreSQL", "Razorpay", "Odoo", "Docker"],
+    highlights: [
+      "Built the backend from scratch (as part of internship) incl. authentication and RBAC for multi-tenant usage",
+      "Integrated Razorpay for subscription-based billing and plan management across tenants",
+      "Integrated Odoo so core business data and operations are fetched/managed via Odoo, enabling tenant-level data isolation",
+    ],
   },
   {
-    rank: 500, // Top 500 Global
-    event: "Google Code Jam 2023",
-    project: "Algorithm Optimization (Dynamic Programming)",
-  }
+    name: "Static Analysis and Compiler Optimization Tool",
+    stack: ["Python", "pycparser", "Graphviz"],
+    highlights: [
+      "Static analysis tool for C programs generating Control Flow Graphs (CFGs) via pycparser",
+      "Data-flow analyses: Reaching Definitions, Live Variable Analysis",
+      "Optimizations: Constant Folding, Constant Propagation, Dead Code Elimination, Unreachable Code Removal",
+      "CFG visualization with Graphviz for analysis and debugging of optimization passes",
+    ],
+  },
+  {
+    name: "Full-Stack Diary Application",
+    stack: ["Node.js", "Express", "MongoDB", "React"],
+    highlights: [
+      "Architected backend with authenticated CRUD operations + RBAC",
+      "Structured schema design enabling efficient indexed date-based retrieval",
+      "MVC architecture for separation of concerns",
+    ],
+  },
+  {
+    name: "CDPC Website - Placement Portal",
+    stack: ["React", "JavaScript", "CSS", "EmailJS"],
+    highlights: [
+      "Reusable component-based UI improving maintainability and scalability",
+      "Asynchronous file upload/download with validation and optimized rendering",
+    ],
+  },
+  {
+    name: "BOST Portal Website",
+    stack: ["React", "JavaScript", "CSS"],
+    highlights: [
+      "Contributed to official college portal with dynamic content management",
+      "Reusable components for structured event scheduling workflows",
+    ],
+  },
+  {
+    name: "Kshitij College Magazine Website",
+    stack: ["React", "HTML", "CSS"],
+    highlights: [
+      "Responsive frontend interfaces with modular component architecture",
+      "Editorial workflows enabling dynamic content updates",
+    ],
+  },
+  {
+    name: "Line Follower Robot",
+    stack: ["Embedded Systems"],
+    highlights: [
+      "Real-time control algorithm integrating IR sensor feedback with motor actuation",
+      "Closed-loop correction mechanism for stable navigation",
+    ],
+  },
 ];
 
 // --------------------------------------------------
-// 4. ACADEMIC BACKGROUND
+// 4. POSITIONS OF RESPONSIBILITY
+// --------------------------------------------------
+
+class Leadership {
+
+  public Software_Community_IIT_Ropar(): void {
+    this.role = "Coordinator";
+    // Organized technical workshops and coding sessions for 200+ students
+    // Topics: Data Structures, Web Development
+    // Mentored junior developers in full-stack project development and collaborative workflows
+  }
+
+  public Kshitij_Literary_Magazine_IIT_Ropar(): void {
+    this.role = "Web Developer";
+    // Developed and maintained responsive React-based web interfaces (modular components)
+    // Collaborated with editorial team to integrate dynamic content and improve usability
+  }
+}
+
+// --------------------------------------------------
+// 5. COMPETITIVE ACHIEVEMENTS
+// --------------------------------------------------
+
+interface Achievement {
+  rank: string;
+  event: string;
+  context: string;
+}
+
+const trophyCabinet: Achievement[] = [
+  {
+    rank: "AIR 2508",
+    event: "JEE Advanced 2024",
+    context: "Among 1.8 lakh+ qualified candidates",
+  },
+  {
+    rank: "99.72 percentile",
+    event: "JEE Main 2024",
+    context: "Among 1.4 million+ candidates",
+  },
+  {
+    rank: "500+ problems solved",
+    event: "Competitive Programming",
+    context: "Data Structures & Algorithms across multiple platforms",
+  },
+];
+
+// --------------------------------------------------
+// 6. ACADEMIC BACKGROUND
 // --------------------------------------------------
 
 const education = new Map<string, string>([
-  ["Stanford University", "MS Computer Science (3.9 GPA)"],
-  ["MIT World Peace Univ", "B.Tech Information Tech (8.8 CGPA)"]
+  ["Indian Institute of Technology, Ropar", "B.Tech Computer Science and Engineering (8.11 CGPA, 2024-2028)"],
+  ["Central Board of Secondary Education", "Senior Secondary (95.4%, 2023)"],
+  ["Council for the Indian School Certificate Examinations", "Secondary, ICSE (94.8%, 2021)"],
 ]);
 
 export default new ProfessionalHistory();
@@ -98,8 +230,10 @@ export default new ProfessionalHistory();
 # TERMINAL OUTPUT
 # ---------------------------------------
 $ user --status
+> Name: Harsh Dalal
 > Status: Open to Opportunities
-> Location: Global / Remote
+> Email: harsh2005dalalwork@gmail.com
+> Links: GitHub | LinkedIn | LeetCode | Portfolio
 > Loading Assets... [||||||||||] 100%
 > Ready.
 ```
